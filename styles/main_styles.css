@@ -93,6 +93,8 @@ a, a:hover, a:visited, a:active, a:link
 	-webkit-font-smoothing: antialiased;
 	-webkit-text-shadow: rgba(0,0,0,.01) 0 0 1px;
 	text-shadow: rgba(0,0,0,.01) 0 0 1px;
+	color: rgba(255,255,255,0.75);
+
 }
 p a:active
 {
@@ -638,7 +640,7 @@ section
 .menu_item a::after
 {
 	display: block;
-	position: absolute;
+	position: relative;
 	top: 52%;
 	left: 0;
 	width: 0;
