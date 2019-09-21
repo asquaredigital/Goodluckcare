@@ -49,6 +49,7 @@ div
 {
 	display: block;
 	position: relative;
+	
 	-webkit-box-sizing: border-box;
     -moz-box-sizing: border-box;
     box-sizing: border-box;
@@ -1046,10 +1047,12 @@ section
 .doctor_image
 {
 	width: 100%;
+	
 }
 .doctor_image img
 {
-	max-width: 50%;
+	max-width: 70%;
+	
 }
 .doctor_content
 {
@@ -1069,6 +1072,7 @@ section
 	height: 4px;
 	background: #32c69a;
 	content: '';
+	
 }
 .doctor_name
 {
@@ -1134,7 +1138,8 @@ section
 }
 .doctors_image
 {
-	position: absolute;
+	position: relative;
+
 	left: 50%;
 	bottom: 0;
 	-webkit-transform: translateX(-50%);

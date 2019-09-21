@@ -839,6 +839,7 @@ section
 {
 	font-size: 16px;
 	font-weight: 600;
+	text-align: justify;
 	color: #FFFFFF;
 	line-height: 1.875;
 	max-width: 480px;
