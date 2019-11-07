@@ -28,13 +28,12 @@
 				<button class="menu_search_button"><i class="fa fa-search" aria-hidden="true"></i></button>
 			</form>
 			<ul>
-				<li class="menu_item"><a href="index.html">Home</a></li>
-				<li class="menu_item"><a href="about.html">About us</a></li>
-				<li class="menu_item"><a href="TeamGLC.html">Team GLC</a></li>
-				<li class="menu_item"><a href="ourservices.html">Our Services</a></li>
-				<li class="menu_item"><a href="career.html">Careers</a></li>
+				<li class="menu_item"><a href="index.php">Home</a></li>
+				<li class="menu_item"><a href="about.php">About us</a></li>
+				<li class="menu_item"><a href="TeamGLC.php">Team GLC</a></li>
+				<li class="menu_item"><a href="ourservices.php">Our Services</a></li>
 
-				<li class="menu_item"><a href="contact.html">Contact</a></li>
+				<li class="menu_item"><a href="contact.php">Contact</a></li>
 			</ul>
 		</div>
 		<div class="menu_social">
@@ -65,18 +64,18 @@
 							<div class="col">
 								<div class="header_top_content d-flex flex-row align-items-center justify-content-start">
 									<div class="logo">
-										<a href="#"><img src="images/logo.png" width="173px" height="48px" halt=""></a>	
+										<a href="#"><img src="images/logo.png" width="193px" height="58px" halt=""></a>	
 									</div>
 									<div class="header_top_extra d-flex flex-row align-items-center justify-content-start ml-auto">
 										<div class="header_top_nav">
 											<ul class="d-flex flex-row align-items-center justify-content-start">
-												<li><a href="contact.html">Help Desk</a></li>
-									<li><a href="contact.html">Reach Us</a></li>
+												<li><a href="contact.php">Help Desk</a></li>
+									<li><a href="contact.php">Reach Us</a></li>
 											</ul>
 										</div>
 										<div class="header_top_phone">
 											<i class="fa fa-phone" aria-hidden="true"></i>
-											<span>02037190747
+											<span>020 3011 2119
 												</span>
 										</div>
 
@@ -96,13 +95,13 @@
 										<div class="header_nav_content d-flex flex-row align-items-center justify-content-start">
 											<nav class="main_nav">
 												<ul class="d-flex flex-row align-items-center justify-content-start">
-													<li><a href="index.html">Home</a></li>
-													<li><a href="about.html">About Us</a></li>
-													<li><a href="TeamGLC.html">Team GLC</a></li>
-													<li class="active"><a href="ourservices.html">Our Services</a></li>
-													<li ><a href="career.html">Careers</a></li>
+													<li><a href="index.php">Home</a></li>
+													<li><a href="about.php">About Us</a></li>
+													<li><a href="TeamGLC.php">Team GLC</a></li>
+													<li class="active"><a href="ourservices.php">Our Services</a></li>
+												
 
-													<li><a href="contact.html">Contact</a></li>
+													<li><a href="contact.php">Contact</a></li>
 												</ul>
 											</nav>
 											<div class="search_content d-flex flex-row align-items-center justify-content-end ml-auto">
@@ -245,17 +244,17 @@
 							<div class="col-lg-4">
 								<div class="about_text">
 
-										<p id ="serv2" >
+										<p align="left" id ="serv2" >
 											<h3>Supported Living
 	
 											</h3> 
 											<p>Do you want to live in your own home with support? This is the type of support for you</p>
 											<ul>	
 													
-													<li> &#9679; Round the clock support(Although this can be less depending on your situation)</li>
-													<li> &#9679; You will have a dedicated team of staff including waking or sleep-in staff at night time</li>
-													<li> &#9679; We will support you to be as independent as possible in your day to day life</li>									
-													<li> &#9679; Together, we will aim to achieve the long term goals or dream that you have</li>									
+													<li> - Round the clock support(Although this can be less depending on your situation)</li>
+													<li> - You will have a dedicated team of staff including waking or sleep-in staff at night time</li>
+													<li> - We will support you to be as independent as possible in your day to day life</li>									
+													<li> - Together, we will aim to achieve the long term goals or dream that you have</li>									
 	
 													
 											</ul>
@@ -265,17 +264,17 @@
 
 
 
-									<p id="serv3">
+									<p style="text-align:left" id="serv3">
 										<h3>Personal Care
 										</h3> 
 
 										<ul>	
 												
-												<li> &#9679; Washing, bathing, dressing</li>
-												<li> &#9679; Shaving, grooming, hair and makeup</li>
-												<li> &#9679; Incontinence</li>									
-												<li> &#9679; Eating, nutrition and weight</li>									
-												<li> &#9679; Prompting medication, helping with application of creams and ointments</li>							
+												<li> - Washing, bathing, dressing</li>
+												<li> - Shaving, grooming, hair and makeup</li>
+												<li> - Incontinence</li>									
+												<li> - Eating, nutrition and weight</li>									
+												<li> - Prompting medication, helping with application of creams and ointments</li>							
 											
 												
 										</ul>
@@ -288,9 +287,9 @@
 										<p>Our live-in care provides you with all the permanent support you’d expect at a residential home – but in the comfort of your own home</p>
 										<ul>	
 												
-												<li> &#9679; Round the clock support</li>
-												<li> &#9679; One-to-one assistance giving you peace of mind in your own home</li>
-												<li> &#9679; Freedom, choice and control to do what you want, when you want</li>									
+												<li> - Round the clock support</li>
+												<li> - One-to-one assistance giving you peace of mind in your own home</li>
+												<li> - Freedom, choice and control to do what you want, when you want</li>									
 												
 												
 										</ul>
@@ -304,13 +303,13 @@
 				
 										<ul>	
 												
-												<li> &#9679; Dusting and vacuuming</li>
-												<li> &#9679; Cleaning bathrooms and kitchens</li>
-												<li> &#9679; Changing bed linen and towels</li>									
-												<li> &#9679; Laundry and ironing</li>									
-												<li> &#9679; Shopping, meal planning and preparation</li>							
-												<li> &#9679; Assist with pet care</li>
-												<li> &#9679;  Prescription collection		</li>
+												<li> - Dusting and vacuuming</li>
+												<li> - Cleaning bathrooms and kitchens</li>
+												<li> - Changing bed linen and towels</li>									
+												<li> - Laundry and ironing</li>									
+												<li> - Shopping, meal planning and preparation</li>							
+												<li> - Assist with pet care</li>
+												<li> -  Prescription collection		</li>
 												
 												
 										</ul>
@@ -323,14 +322,14 @@
 				
 										<ul>	
 												
-												<li> &#9679; Escort to appointments</li>
-												<li> &#9679; Accompanying to social events, shopping, theatre or cinema</li>
-												<li> &#9679; Participating in hobbies and crafts</li>									
-												<li> &#9679; Accompanying to lunch or dinner</li>									
-												<li> &#9679; Planning outings, trips and travel</li>							
-												<li> &#9679; Visits to family, friends or neighbours</li>
-												<li> &#9679; Companionship and conversation	</li>
-												<li> &#9679; Sitting service to offer respite	</li>
+												<li> - Escort to appointments</li>
+												<li> - Accompanying to social events, shopping, theatre or cinema</li>
+												<li> - Participating in hobbies and crafts</li>									
+												<li> - Accompanying to lunch or dinner</li>									
+												<li> - Planning outings, trips and travel</li>							
+												<li> - Visits to family, friends or neighbours</li>
+												<li> - Companionship and conversation	</li>
+												<li> - Sitting service to offer respite	</li>
 
 												
 												
@@ -361,9 +360,21 @@
 	<!-- Doctors -->
 
 	
-	<!-- Footer -->
+<!-- Footer -->
+	
+		<script>
+	window.fwSettings={
+	'widget_id':47000001917
+	};
+	!function(){if("function"!=typeof window.FreshworksWidget){var n=function(){n.q.push(arguments)};n.q=[],window.FreshworksWidget=n}}() 
+</script>
+<script type='text/javascript' src='https://widget.freshworks.com/widgets/47000001917.js' async defer></script>
 
+	<script src="jquery-2.1.0.min.js"></script>
+	<script src="app.js"></script>
 	<footer class="footer">
+	   
+
 		<div class="parallax_background parallax-window" data-parallax="scroll" data-image-src="images/footer.jpg" data-speed="0.8"></div>
 		<div class="footer_content">
 			<div class="container">
@@ -382,6 +393,10 @@
 											<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
 										</ul>
 									</div>
+									<div>
+										<p style="color:#a5a5a5;"> <br>Proud member of</p>
+										<img src="images/ukhca.png" height="35%" width="35%"> 
+									</div>
 							<div class="copyright">
 Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 </div>
@@ -393,14 +408,17 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						<div class="footer_contact">
 							<div class="footer_contact_title">Quick Contact</div>
 							<div class="footer_contact_form_container">
-								<form action="#" class="footer_contact_form" id="footer_contact_form">
+									<form action="mailer.php" id="ajax-contact" method="post" class="footer_contact_form" >
 									<div class="d-flex flex-xl-row flex-column align-items-center justify-content-between">
-										<input type="text" class="footer_contact_input" placeholder="Name" required="required">
-										<input type="email" class="footer_contact_input" placeholder="E-mail" required="required">
+										<input type="text" id="name" name="name" class="footer_contact_input" placeholder="Name" required="required">
+										<input type="email" id="email" name="email" class="footer_contact_input" placeholder="E-mail" required="required">
 									</div>
-									<textarea class="footer_contact_input footer_contact_textarea" placeholder="Message" required="required"></textarea>
-									<button class="footer_contact_button">send message</button>
-								</form>
+									<textarea name="message" id="message" class="footer_contact_input footer_contact_textarea" placeholder="Message" required="required"></textarea>
+									<button type="submit" class="footer_contact_button">send message</button>
+
+									
+						
+                         </form>
 							</div>
 						</div>
 					</div>
@@ -408,6 +426,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 					<!-- Footer Hours -->
 				
 				</div>
+				
 			</div>
 		</div>
 		<div class="footer_bar">
@@ -417,27 +436,27 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						<div class="footer_bar_content d-flex flex-sm-row flex-column align-items-lg-center align-items-start justify-content-start">
 							<nav class="footer_nav">
 								<ul class="d-flex flex-lg-row flex-column align-items-lg-center align-items-start justify-content-start">
-									<li><a href="index.html">Home</a></li>
-									<li><a href="about.html">About us</a></li>
-									<li><a href="TeamGLC.html">Team GLC</a></li>
-									<li class="active"><a href="ourservices.html">Our Services</a></li>
-									<li  ><a href="career.html">Careers</a></li>
+									<li ><a href="index.php">Home</a></li>
+									<li ><a href="about.php">About us</a></li>
+									<li><a href="TeamGLC.php">Team GLC</a></li>
+									<li class="active"><a href="ourservices.php">Our Services</a></li>
 
-									<li><a href="contact.html">Contact</a></li>
+									<li ><a href="contact.php">Contact</a></li>
 				
 				
 								</ul>
 							</nav>
 							<div class="footer_links">
 								<ul class="d-flex flex-lg-row flex-column align-items-lg-center align-items-start justify-content-start">
-									<li><a href="contact.html">Help Desk</a></li>
-									<li><a href="contact.html">Reach Us</a></li>
+									<li><a href="contact.php">Help Desk</a></li>
+									<li><a href="contact.php">Reach Us</a></li>
 								</ul>
 							</div>
 							<div class="footer_phone ml-lg-auto">
 								<i class="fa fa-phone" aria-hidden="true"></i>
-								<span>0208 538 2737	</span>
+								<span>020 3011 2119	</span>
 							</div>
+							
 						</div>
 					</div>
 				</div>

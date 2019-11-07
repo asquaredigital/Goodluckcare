@@ -28,13 +28,12 @@
 				<button class="menu_search_button"><i class="fa fa-search" aria-hidden="true"></i></button>
 			</form>
 			<ul>
-				<li class="menu_item"><a href="index.html">Home</a></li>
-				<li class="menu_item"><a href="about.html">About us</a></li>
-				<li class="menu_item"><a href="TeamGLC.html">Team GLC</a></li>
-				<li class="menu_item"><a href="ourservices.html">Our Services</a></li>
-				<li class="menu_item"><a href="career.html">Careers</a></li>
+				<li class="menu_item"><a href="index.php">Home</a></li>
+				<li class="menu_item"><a href="about.php">About us</a></li>
+				<li class="menu_item"><a href="TeamGLC.php">Team GLC</a></li>
+				<li class="menu_item"><a href="ourservices.php">Our Services</a></li>
 
-				<li class="menu_item"><a href="contact.html">Contact</a></li>
+				<li class="menu_item"><a href="contact.php">Contact</a></li>
 			</ul>
 		</div>
 		<div class="menu_social">
@@ -64,18 +63,18 @@
 							<div class="col">
 								<div class="header_top_content d-flex flex-row align-items-center justify-content-start">
 									<div class="logo">
-										<a href="#"><img src="images/logo.png" width="173px" height="48px" halt=""></a>	
+										<a href="#"><img src="images/logo.png" width="193px" height="58px" halt=""></a>	
 									</div>
 									<div class="header_top_extra d-flex flex-row align-items-center justify-content-start ml-auto">
 										<div class="header_top_nav">
 											<ul class="d-flex flex-row align-items-center justify-content-start">
-												<li><a href="contact.html">Help Desk</a></li>
-												<li><a href="contact.html">Reach Us</a></li>
+												<li><a href="contact.php">Help Desk</a></li>
+												<li><a href="contact.php">Reach Us</a></li>
 											</ul>
 										</div>
 										<div class="header_top_phone">
 											<i class="fa fa-phone" aria-hidden="true"></i>
-											<span>02037190747
+											<span>020 3011 2119
 												</span>
 										</div>
 
@@ -95,13 +94,13 @@
 										<div class="header_nav_content d-flex flex-row align-items-center justify-content-start">
 											<nav class="main_nav">
 												<ul class="d-flex flex-row align-items-center justify-content-start">
-													<li class="active"><a href="index.html">Home</a></li>
-													<li><a href="about.html">About Us</a></li>
-													<li><a href="TeamGLC.html">Team GLC</a></li>
-													<li><a href="ourservices.html">Our Services</a></li>
-													<li><a href="career.html">Careers</a></li>
+													<li class="active"><a href="index.php">Home</a></li>
+													<li><a href="about.php">About Us</a></li>
+													<li><a href="TeamGLC.php">Team GLC</a></li>
+													<li><a href="ourservices.php">Our Services</a></li>
+												
 
-													<li><a href="contact.html">Contact</a></li>
+													<li><a href="contact.php">Contact</a></li>
 												</ul>
 											</nav>
 											<div class="search_content d-flex flex-row align-items-center justify-content-end ml-auto">
@@ -127,7 +126,7 @@
 						<div class="home_content">
 							<div class="home_title">Person Centered and High Quality Care</div>
 							<div class="home_text">We have many years experience in delivering care and support to individuals in their own homes. We are Good Luck Care Limited devoted to providing the highest-quality care for people in need in the comfort of their own homes..</div>
-							<div class="button home_button"><a href="ourservices.html"><span>read more</span><span>read more</span></a></div>
+							<div class="button home_button"><a href="ourservices.php"><span>read more</span><span>read more</span></a></div>
 						</div>
 					</div>
 				</div>
@@ -149,7 +148,7 @@
 								<div class="cta_title">Do you want to live in your own home with support? This is the type of support for you.</div>
 								<div class="cta_subtitle">Escort to appointments, Accompanying to social events, shopping, theatre or cinema...,</div>
 							</div>
-							<div class="button cta_button ml-xl-auto"><a href="services.html?id=#serv1"><span>View More</span><span>View More</span></a></div>
+							<div class="button cta_button ml-xl-auto"><a href="services.php?id=#serv1"><span>View More</span><span>View More</span></a></div>
 						</div>
 					</div>
 				</div>
@@ -166,9 +165,14 @@
 
 	<div class="departments">
 		<div class="container">
+		    <div class="row">
+				<div class="col text-center">
+				  <p> <script type="text/javascript" src="//www.cqc.org.uk/sites/all/modules/custom/cqc_widget/widget.js?data-id=1-2703145341&data-host=www.cqc.org.uk&type=location"></script></p> 
+				</div>
+			</div>
 			<div class="row">
 				<div class="col text-center">
-					<div class="section_title">Our Services</div>
+					<div class="section_title"><br>Our Services</div>
 					<div class="section_subtitle"></div>
 				</div>
 			</div>
@@ -182,42 +186,44 @@
 								
 								<!-- Slide -->
 								<div class="owl-item dept_item">
-									<a href="https://www.cqc.org.uk/location/1-2703145341?referer=widget3"><div class="dept_image"><img src="images/dept_1.jpg" alt=""></div></a>
+									<a href="outservices.php?id=#serv1"><div class="dept_image"><img src="images/dept_1.jpg" alt=""></div></a>
 									<div class="dept_content">
 										<div class="dept_title">Supported Living</div>
-										<div class="dept_link"><a href="services.html?id=#serv1">Read More</a></div>
+										<div class="dept_link"><a href="outservices.php?id=#serv1">Read More</a></div>
 									</div>
 								</div>
 
 								<!-- Slide -->
 								<div class="owl-item dept_item">
-									<a href="services.html?id=#serv2" target="\blank"><div class="dept_image"><img src="images/dept_2.jpg" alt=""></div></a>									<div class="dept_content">
+									<a href="ourservices.php?id=#serv2" target="\blank"><div class="dept_image"><img src="images/dept_2.jpg" alt=""></div></a>									<div class="dept_content">
 										<div class="dept_title">Personal Care</div>
-										<div class="dept_link"><a href="services.html?id=#serv2" target="\blank">Read More</a></div>
+										<div class="dept_link"><a href="ourservices.php?id=#serv2" target="\blank">Read More</a></div>
 									</div>
 								</div>
 
 								<!-- Slide -->
 								<div class="owl-item dept_item">
-									<a href="services.html?id=#serv3" target="\blank"><div class="dept_image"><img src="images/dept_3.jpg" alt=""></div></a>									<div class="dept_content">
+									<a href="ourservices.php?id=#serv3" target="\blank"><div class="dept_image"><img src="images/dept_3.jpg" alt=""></div></a>									<div class="dept_content">
 										<div class="dept_title">Live in Care</div>
-										<div class="dept_link"><a href="services.html?id=#serv3">Read More</a></div>
+										<div class="dept_link"><a href="ourservices.php?id=#serv3">Read More</a></div>
 									</div>
 								</div>
 
 								<!-- Slide -->
-								<div class="owl-item dept_item">
-									<a href="services.html?id=#serv4" target="\blank"><div class="dept_image"><img src="images/dept_4.jpg" alt=""></div></a>									<div class="dept_content">
-										<div class="dept_title">Household </div>
-										<div class="dept_link"><a href="services.html?id=#serv4"">Read More</a></div>
+									<div class="owl-item dept_item">
+									<a href="ourservices.php?id=#serv4" target="\blank"><div class="dept_image"><img src="images/dept_4.jpg" alt=""></div></a>									<div class="dept_content">
+										<div class="dept_title">Live in Care</div>
+										<div class="dept_link"><a href="ourservices.php?id=#serv4">Read More</a></div>
 									</div>
 								</div>
+
+							
 								<!-- Slide -->
 								<div class="owl-item dept_item">
-									<a href="services.html?id=#serv5" target="\blank"><div class="dept_image"><img src="images/dept_5.jpg" alt=""></div></a>										<div class="dept_content">
+									<a href="ourservices.php?id=#serv5" target="\blank"><div class="dept_image"><img src="images/dept_5.jpg" alt=""></div></a>										<div class="dept_content">
 											<div class="dept_title">Companionship 
 												</div>
-											<div class="dept_link"><a href="services.html?id=#serv5"">Read More</a></div>
+											<div class="dept_link"><a href="ourservices.php?id=#serv5"">Read More</a></div>
 										</div>
 									</div>
 
@@ -241,8 +247,20 @@
 				<!-- Latest News -->
 				
 	<!-- Footer -->
+	
+		<script>
+	window.fwSettings={
+	'widget_id':47000001917
+	};
+	!function(){if("function"!=typeof window.FreshworksWidget){var n=function(){n.q.push(arguments)};n.q=[],window.FreshworksWidget=n}}() 
+</script>
+<script type='text/javascript' src='https://widget.freshworks.com/widgets/47000001917.js' async defer></script>
 
+	<script src="jquery-2.1.0.min.js"></script>
+	<script src="app.js"></script>
 	<footer class="footer">
+	   
+
 		<div class="parallax_background parallax-window" data-parallax="scroll" data-image-src="images/footer.jpg" data-speed="0.8"></div>
 		<div class="footer_content">
 			<div class="container">
@@ -262,7 +280,7 @@
 										</ul>
 									</div>
 									<div>
-										<p style="color:#a5a5a5;"> <br>We are working with</p>
+										<p style="color:#a5a5a5;"> <br>Proud member of</p>
 										<img src="images/ukhca.png" height="35%" width="35%"> 
 									</div>
 							<div class="copyright">
@@ -276,14 +294,17 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						<div class="footer_contact">
 							<div class="footer_contact_title">Quick Contact</div>
 							<div class="footer_contact_form_container">
-								<form action="#" class="footer_contact_form" id="footer_contact_form">
+									<form action="mailer.php" id="ajax-contact" method="post" class="footer_contact_form" >
 									<div class="d-flex flex-xl-row flex-column align-items-center justify-content-between">
-										<input type="text" class="footer_contact_input" placeholder="Name" required="required">
-										<input type="email" class="footer_contact_input" placeholder="E-mail" required="required">
+										<input type="text" id="name" name="name" class="footer_contact_input" placeholder="Name" required="required">
+										<input type="email" id="email" name="email" class="footer_contact_input" placeholder="E-mail" required="required">
 									</div>
-									<textarea class="footer_contact_input footer_contact_textarea" placeholder="Message" required="required"></textarea>
-									<button class="footer_contact_button">send message</button>
-								</form>
+									<textarea name="message" id="message" class="footer_contact_input footer_contact_textarea" placeholder="Message" required="required"></textarea>
+									<button type="submit" class="footer_contact_button">send message</button>
+
+									
+						
+                         </form>
 							</div>
 						</div>
 					</div>
@@ -291,6 +312,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 					<!-- Footer Hours -->
 				
 				</div>
+				
 			</div>
 		</div>
 		<div class="footer_bar">
@@ -300,27 +322,27 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						<div class="footer_bar_content d-flex flex-sm-row flex-column align-items-lg-center align-items-start justify-content-start">
 							<nav class="footer_nav">
 								<ul class="d-flex flex-lg-row flex-column align-items-lg-center align-items-start justify-content-start">
-									<li class="active"><a href="index.html">Home</a></li>
-									<li><a href="about.html">About us</a></li>
-									<li><a href="TeamGLC.html">Team GLC</a></li>
-									<li><a href="ourservices.html">Our Services</a></li>
-									<li><a href="career.html">Careers</a></li>
+									<li class="active"><a href="index.php">Home</a></li>
+									<li><a href="about.php">About us</a></li>
+									<li><a href="TeamGLC.php">Team GLC</a></li>
+									<li><a href="ourservices.php">Our Services</a></li>
 
-									<li><a href="contact.html">Contact</a></li>
+									<li ><a href="contact.php">Contact</a></li>
 				
 				
 								</ul>
 							</nav>
 							<div class="footer_links">
 								<ul class="d-flex flex-lg-row flex-column align-items-lg-center align-items-start justify-content-start">
-									<li><a href="contact.html">Help Desk</a></li>
-									<li><a href="contact.html">Reach Us</a></li>
+									<li><a href="contact.php">Help Desk</a></li>
+									<li><a href="contact.php">Reach Us</a></li>
 								</ul>
 							</div>
 							<div class="footer_phone ml-lg-auto">
 								<i class="fa fa-phone" aria-hidden="true"></i>
-								<span>0208 538 2737	</span>
+								<span>020 3011 2119	</span>
 							</div>
+							
 						</div>
 					</div>
 				</div>
