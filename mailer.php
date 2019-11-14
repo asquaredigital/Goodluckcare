@@ -21,11 +21,13 @@
 
         // Set the recipient email address.
         // FIXME: Update this to your desired email address.
-        $recipient = "support@goodluckcare.freshdesk.com";
+        $recipient = "contact@goodluckcare.co.uk";
 
         // Set the email subject.
         $subject = "Query from $name";
-        $from="goodluckcare@asquaredemo.com";
+        $from="mailer@goodluckcare.co.uk";
+        $sentby="eladinesh@ymail.com";
+        $retrun="eladinesh@ymail.com";
 
         // Build the email content.
         $email_content = "Name: $name\n";
@@ -34,8 +36,9 @@
 
         // Build the email headers.
         $email_headers = "From: $name <$from>\n";
-        $email_headers .="Reply-To: $email";
-        //$headers .= "Return-Path: myplace@example.com\r\n";
+        $email_headers .="Reply-To: $email\n";
+       // $email_headers .="Sent by: $sentby\n";
+        //$email_headers .= "Return-Path: $retrun";
 
         // Send the email.
         if (mail($recipient, $subject, $email_content, $email_headers)) {

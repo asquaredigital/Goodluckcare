@@ -415,7 +415,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 									</div>
 									<textarea name="message" id="message" class="footer_contact_input footer_contact_textarea" placeholder="Message" required="required"></textarea>
 									<button type="submit" class="footer_contact_button">send message</button>
-
+ <div id="form-messages" style="color:#ffffff"></div>
 									
 						
                          </form>
