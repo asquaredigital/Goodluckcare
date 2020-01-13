@@ -166,29 +166,7 @@
 			  </div>
 				
 			</div> <br>
-			<div class="container">
 			
-				<div class="row">
-					<div class="col-sm-8">
-					  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2475.293970670974!2d-0.20377928468722292!3d51.654453879659535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876178e36d1459f%3A0xd890a9522099e602!2sHigh%20St%2C%20Barnet%2C%20UK!5e0!3m2!1sen!2sin!4v1572872109393!5m2!1sen!2sin" width="100%" height="320" frameborder="0" style="border:0" allowfullscreen></iframe>
-					</div>
-					<div class="col-sm-4" id="contact2">
-						<br/>
-						
-
-
-				
-						<img id="img1" src="images/add.png" width="20px" height="25px"></i>  Satellite Office,<br/>
-						&nbsp;&nbsp;&nbsp;&nbsp;Room 1.1, Suite C,<br/>
-						&nbsp;&nbsp;&nbsp;&nbsp;169 High Street, <br/>
-						&nbsp;&nbsp;&nbsp;&nbsp;Barnet EN5 5SU <br/><br/>
-					
-	
-	
-					  </div>
-				  </div>
-					
-				</div>
 			
 		</div>
 	
