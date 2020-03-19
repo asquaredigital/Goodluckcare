@@ -186,7 +186,7 @@
 								
 								<!-- Slide -->
 								<div class="owl-item dept_item">
-									<a href="outservices.php?id=#serv1"><div class="dept_image"><img src="images/dept_1.jpg" alt=""></div></a>
+									<a href="ourservices.php?id=#serv1"><div class="dept_image"><img src="images/dept_1.jpg" alt=""></div></a>
 									<div class="dept_content">
 										<div class="dept_title">Supported Living</div>
 										<div class="dept_link"><a href="outservices.php?id=#serv1">Read More</a></div>

@@ -152,7 +152,7 @@
 			
 					<img id="img1" src="images/add.png" width="20px" height="25px"> Main Office : <br> &nbsp;&nbsp;&nbsp; GOODLUCK CARE LIMITED, <br> &nbsp;&nbsp;&nbsp;&nbsp;VISTA BUSINESS CENTRE,<br/>
 					&nbsp;&nbsp;&nbsp;&nbsp;50, SALISBURY ROAD,<br/>
-					&nbsp;&nbsp;&nbsp;&nbsp;SUITE 47 1st FLOOR,<br/>
+					&nbsp;&nbsp;&nbsp;&nbsp;SUITE 66 1st FLOOR,<br/>
 
 					&nbsp;&nbsp;&nbsp;&nbsp;HOUNSLOW,MIDDLESEX, <br/>
 					&nbsp;&nbsp;&nbsp;&nbsp;TW4 6JQ <br/><br/>
