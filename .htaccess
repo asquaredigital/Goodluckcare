@@ -1,4 +1,6 @@
 
+RewriteOptions inherit
+
 RewriteEngine on
 
 RewriteEngine On
