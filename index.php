@@ -241,6 +241,31 @@
 		</div>
 	</div>
 
+	<div class="row">
+				<div class="col text-center">
+					<div class="section_title">Testimonials</div>
+					<div class="section_subtitle"></div>
+				</div>
+			</div>
+
+			<div class="container testimonials ">
+			<p class="dept_title text-dark ">
+			<span class="text-success">Good Luck Care</span> provided live-in care for my uncle in the last three years of his life.
+			 Throughout this time, the management team at GLC took great care to accommodate my uncle’s complex and changing needs. This entailed providing an experienced live-in carer, plus additional nighttime and relief carers as required.  </p>
+
+			
+			<p class="dept_title text-dark mt-2">
+My uncle’s principal carer, Alice, is an exceptional woman, who looked after him with a devotion that cannot be overstated. Alice’s professionalism, skill and compassion, coupled with unfailing good humour, enabled my uncle to remain contentedly at home to the end of his life. 
+</p>
+
+
+<p class="dept_title text-dark mt-2 mb-4">
+The family will always be grateful to Good Luck Care for the exemplary way they met my uncle’s needs and dealt with his account.
+</p>
+</div>
+
+			</div>
+
 	<!-- FAQ & News -->
 
 	
@@ -294,7 +319,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						<div class="footer_contact">
 							<div class="footer_contact_title">Quick Contact</div>
 							<div class="footer_contact_form_container">
-									<form action="mailer.php" id="ajax-contact" method="post" class="footer_contact_form" >
+									<form action="contactmailer.php" id="ajax-contact" method="post" class="footer_contact_form" >
 									<div class="d-flex flex-xl-row flex-column align-items-center justify-content-between">
 										<input type="text" id="name" name="name" class="footer_contact_input" placeholder="Name" required="required">
 										<input type="email" id="email" name="email" class="footer_contact_input" placeholder="E-mail" required="required">

@@ -225,7 +225,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						<div class="footer_contact">
 							<div class="footer_contact_title">Quick Contact</div>
 							<div class="footer_contact_form_container">
-									<form action="mailer.php" id="ajax-contact" method="post" class="footer_contact_form" >
+									<form action="contactmailer.php" id="ajax-contact" method="post" class="footer_contact_form" >
 									<div class="d-flex flex-xl-row flex-column align-items-center justify-content-between">
 										<input type="text" id="name" name="name" class="footer_contact_input" placeholder="Name" required="required">
 										<input type="email" id="email" name="email" class="footer_contact_input" placeholder="E-mail" required="required">
