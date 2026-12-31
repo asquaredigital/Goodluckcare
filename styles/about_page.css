@@ -1,4 +1,4 @@
-/* About page (shared section styles are in home.css) */
+/* About and Team GLC pages (shared section styles are in home.css) */
 .hp p,
 .hp ul
 {
@@ -76,5 +76,113 @@
 		flex-basis: 84px;
 		width: 84px;
 		margin-right: 18px;
+	}
+}
+
+/* Team GLC page */
+.tm_image img
+{
+	display: block;
+	width: 100%;
+	height: 400px;
+	object-fit: cover;
+	object-position: center 30%;
+	border-radius: 8px;
+}
+.tm_list
+{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px 48px;
+}
+.tm_list_wide
+{
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px 40px;
+}
+.tm_list li
+{
+	position: relative;
+	padding-left: 22px;
+	font-size: 16px;
+	line-height: 1.6;
+	color: #454d4b;
+}
+.tm_list li::before
+{
+	position: absolute;
+	top: 9px;
+	left: 0;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #32c69a;
+	content: '';
+}
+.tm_people
+{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 30px;
+	margin-top: 30px;
+}
+.tm_person
+{
+	padding: 32px;
+	border: 1px solid #dfe7e5;
+	border-radius: 8px;
+}
+.tm_person h3
+{
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.3;
+	color: #2f3a38;
+	margin: 0 0 4px;
+}
+.hp .tm_person p
+{
+	font-size: 16px;
+	line-height: 1.75;
+	color: #5f6368;
+	margin: 0 0 14px;
+}
+.hp .tm_person p:last-child
+{
+	margin-bottom: 0;
+}
+.hp .tm_person .tm_role
+{
+	font-weight: 600;
+	color: #1b8765;
+	margin-bottom: 18px;
+}
+@media only screen and (max-width: 991px)
+{
+	.tm_image img
+	{
+		height: 340px;
+		margin-top: 16px;
+	}
+	.tm_list_wide
+	{
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.tm_people
+	{
+		grid-template-columns: 1fr;
+	}
+}
+@media only screen and (max-width: 575px)
+{
+	.tm_list,
+	.tm_list_wide
+	{
+		grid-template-columns: 1fr;
+		gap: 14px;
+	}
+	.tm_person
+	{
+		padding: 22px;
 	}
 }

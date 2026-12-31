@@ -5,7 +5,7 @@
 
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="Health medical template project">
+<meta name="description" content="Meet the Goodluck Care team: carefully recruited, trained and DBS checked carers, and the directors who lead them.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
 <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
@@ -14,6 +14,8 @@
 <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css">
 <link rel="stylesheet" type="text/css" href="styles/about.css">
 <link rel="stylesheet" type="text/css" href="styles/about_responsive.css">
+<link rel="stylesheet" type="text/css" href="styles/home.css">
+<link rel="stylesheet" type="text/css" href="styles/about_page.css">
 </head>
 <body>
 
@@ -115,125 +117,101 @@
 		</div>
 	</div>
 
-	<!-- About -->
+	<!-- Team -->
 
-	<div class="about">
-		<div class="container">
-			<div class="row">
-				<div class="col text-center">
-					<div class="section_title">Our Trusted Team
+	<div class="hp">
 
+		<div class="hp_section">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-lg-7">
+						<h2 class="hp_title">Our trusted team</h2>
+						<p class="hp_text">All our carers are carefully recruited and trained to the highest possible standards. All staff members are DBS checked to an enhanced level and are fully insured with public liability cover.</p>
+						<p class="hp_text">Our carers always wear a uniform and carry a photographic identification badge, for added security and peace of mind.</p>
+						<p class="hp_text">We aim to employ the very best and most passionate carers, so that you or your relative can enjoy a comfortable care service and build a good relationship.</p>
 					</div>
+					<div class="col-lg-5 tm_image"><img src="images/dept_2.jpg" alt="A carer in uniform combing a client's hair"></div>
 				</div>
 			</div>
-			<div class="row about_row row-eq-height">
-				<div class="col-lg-4">
-				<div class="about_text"></div>
-					<div class="about_text"><p>All our carers are recruited and trained carefully to the highest possible standards. All staff members are DBS checked to an enhanced level and are fully insured with public liability cover. Our carers always wear a uniform and carry a photographic identification badges with  them for added security and peace of mind.
+		</div>
 
-						</p></div>
-				<p></p>
-						<p>We aim to employ the very best & passionate carers so that you or your relative can enjoy a comfortable care service and build a good relationship.</p>
+		<!-- Values -->
 
-					<p></p>
-					<p style="text-align:left">At Goodluck care we motivate our staff to be: <br>
-						
-									
-									
-								 - Welcoming and friendly.<br>
-								 - Polite and courteous.<br>
-								- Cheerful and pleasant with an appropriate sense of humour.<br>									
-								 - Actively helpful and caring in their approach and attitude.<br>									
-								 - Understanding and responsive of the needs and preferences of our clients.<br>							
-								 - Respectful of the personality and culture of our clients.<br>
-							- Happy to listen and talk to our clients.									<br>
-								 - Informal where appropriate, efficient and take pride in their work.<br>
-									
-							 - Encouraging of comments, suggestions and complaints, and receptive towards them.<br>
-								
-			
-			
-					</p>
-					<p><br/></p>
-					<p style="text-align:left"> Leading a company is as critical as its operations. To ensure leadership of the required quality at Goodluck care, we have the following:
-
-							<br>
-						
-							
-							
-						 - A management approach which creates an open, positive and inclusive atmosphere.<br>
-						 - Effective quality assurance and quality monitoring systems.<br>
-						 - Registered Managers who are qualified, competent and experienced for the job roles.<br>									
-						 - Accounting and financial procedures which will safeguard the clients’ interests.<br>									
-						 - Understanding and responsive of the needs and preferences of our clients.<br>							
-						 - Regular supervision and appraisals.<br>
-						 - Reassurance that the health, safety and welfare of our clients and Carers are promoted and protected at all times.									
-						
-						
-	
-
-			</p>
-
-
-				</div>
-
-				</div>
-				
-				
+		<div class="hp_section hp_tint">
+			<div class="container">
+				<h2 class="hp_title">How we care</h2>
+				<p class="hp_text hp_intro">At Goodluck Care we motivate our staff to be:</p>
+				<ul class="tm_list tm_list_wide">
+						<li>Welcoming and friendly</li>
+						<li>Polite and courteous</li>
+						<li>Cheerful and pleasant, with an appropriate sense of humour</li>
+						<li>Actively helpful and caring in their approach and attitude</li>
+						<li>Understanding of, and responsive to, the needs and preferences of our clients</li>
+						<li>Respectful of the personality and culture of our clients</li>
+						<li>Happy to listen and talk to our clients</li>
+						<li>Informal where appropriate, efficient, and proud of their work</li>
+						<li>Open to comments, suggestions and complaints</li>
+				</ul>
 			</div>
-			<div class="doctors">
-					<div class="doctors_image"></div>
-					<div class="container">
-						
-						<div class="row doctors_row">
-							
-						
-			
-							<!-- Doctor -->
-							<div class="col-xl-6 col-md-6">
-								<div class="doctor">
-									<div class="doctor_content">
-										<div class="doctor_name"><a href="#">Badrianth Balavenkateshan</a></div>
-										<div class="doctor_title">Director</div>
-									</div>
-									
-									
-									<p class="about_text">Badrianth Balavenkateshan is the Director of Goodluck care limited. He has a proven track record of being a successful entrepreneur. He was awarded ‘ the entrepreneur of the year’ in 2013. He is an experienced professional and oversees the in-house marketing department. Badri works to ensure that Goodluck Care integrates corporate social responsibility within every aspect of business operations. He also plays a key role in making strategic business decisions.</p>
-		
-								</div>
-							</div>
-		
-								
-								<div class="col-xl-6 col-md-6">
-		
-								<div class="doctor">
-										<div class="doctor_content">
-											<div class="doctor_name"><a href="#">Vijay Jambulingam</a></div>
-											<div class="doctor_title">Managing Director and Registered Manager</div>
-										</div>
-										<p class="about_text">Vijay Jambulingam  is the Managing Director and the Registered Manager of Goodluck care limited. He holds more than a decade of experience in the UK and is a Seasoned IT Business Practice Manager with exposure to various domains including Health & Social Care. As Director of Goodluck care limited Vijay looks after the business operations and marketing along with the other director. His knowledge, expertise and adaptable style helps to direct Goodluck Care limited to being a leading provider of expert home care. Vijay draws on his extensive experience in the health & social care sector to focus on key strategic issues.</p>
-		
-									</div>
-							</div>
-			
-						
+		</div>
+
+		<!-- Directors -->
+
+		<div class="hp_section">
+			<div class="container">
+				<h2 class="hp_title">Our directors</h2>
+				<div class="tm_people">
+					<div class="tm_person">
+						<h3>Badrianth Balavenkateshan</h3>
+						<p class="tm_role">Director</p>
+						<p>Badrianth Balavenkateshan is the Director of Goodluck Care Limited. He has a proven track record of being a successful entrepreneur, and was awarded ‘the entrepreneur of the year’ in 2013.</p>
+						<p>He is an experienced professional and oversees the in-house marketing department. Badri works to ensure that Goodluck Care integrates corporate social responsibility within every aspect of business operations. He also plays a key role in making strategic business decisions.</p>
+					</div>
+					<div class="tm_person">
+						<h3>Vijay Jambulingam</h3>
+						<p class="tm_role">Managing Director and Registered Manager</p>
+						<p>Vijay Jambulingam is the Managing Director and the Registered Manager of Goodluck Care Limited. He holds more than a decade of experience in the UK and is a seasoned IT Business Practice Manager with exposure to various domains including health and social care.</p>
+						<p>Vijay looks after the business operations and marketing along with the other director. His knowledge, expertise and adaptable style help to direct Goodluck Care Limited to being a leading provider of expert home care. Vijay draws on his extensive experience in the health and social care sector to focus on key strategic issues.</p>
 					</div>
 				</div>
 			</div>
 		</div>
-		<!-- Doctors -->
 
-	
+		<!-- Leadership -->
 
-	<!-- Milestones -->
+		<div class="hp_section hp_tint">
+			<div class="container">
+				<h2 class="hp_title">Quality leadership</h2>
+				<p class="hp_text hp_intro">Leading a company is as critical as its operations. To ensure leadership of the required quality, we have:</p>
+				<ul class="tm_list">
+						<li>A management approach which creates an open, positive and inclusive atmosphere</li>
+						<li>Effective quality assurance and quality monitoring systems</li>
+						<li>Registered Managers who are qualified, competent and experienced for the job roles</li>
+						<li>Accounting and financial procedures which safeguard our clients’ interests</li>
+						<li>Understanding of, and responsiveness to, the needs and preferences of our clients</li>
+						<li>Regular supervision and appraisals</li>
+						<li>Reassurance that the health, safety and welfare of our clients and carers are promoted and protected at all times</li>
+				</ul>
+			</div>
+		</div>
 
-	
+		<!-- Call To Action -->
 
-	<!-- CTA -->
+		<div class="hp_cta">
+			<div class="container">
+				<div>
+					<h2>Talk to us about care at home</h2>
+					<p>Call us on <a href="tel:02030112119">020 3011 2119</a> or send us a message.</p>
+				</div>
+				<div class="hp_actions">
+					<a href="contact.php" class="hp_btn hp_btn_light">Contact us</a>
+					<a href="career.php" class="hp_btn hp_btn_line">Join our team</a>
+				</div>
+			</div>
+		</div>
 
-	
+	</div>
 
-	
 <!-- Footer -->
 	
 		<script>
@@ -246,7 +224,7 @@
 
 	<script src="jquery-2.1.0.min.js"></script>
 	<script src="app.js"></script>
-	<footer class="footer">
+	<footer class="footer hp">
 	   
 
 		<div class="parallax_background parallax-window" data-parallax="scroll" data-image-src="images/footer.jpg" data-speed="0.8"></div>
@@ -288,7 +266,15 @@ Copyright &copy;<?php echo date('Y'); ?>, All rights reserved by www.goodluckcar
 						</div>
 					</div>
 
-					<!-- Footer Hours -->
+					<!-- Footer Address -->
+					<div class="col-lg-4 footer_col">
+						<div class="footer_contact hp_address">
+							<div class="footer_contact_title">Main Office</div>
+							<p>Goodluck Care Limited,<br>Vista Business Centre,<br>50, Salisbury Road,<br>Suite 66 1st Floor,<br>Hounslow, Middlesex,<br>TW4 6JQ</p>
+							<p>contact@goodluckcare.co.uk</p>
+							<p>Office Hours: 9.30 AM to 5.00 PM</p>
+						</div>
+					</div>
 				
 				</div>
 				

@@ -125,8 +125,14 @@
 				<!-- Career Form -->
 				<div class="col-lg-7 career_col">
 					<div class="career_card">
-						<h2 class="career_title">Join our team</h2>
-						<p class="career_text">Are you looking for a job in care? Work with Goodluck Care as part of a friendly, professional team of trained carers. To apply, enter your details below and we will contact you about working with us.</p>
+						<h2 class="career_title">Join Our Team</h2>
+						<p class="career_lead">Make a difference in someone’s life, every day.</p>
+						<div class="career_text">
+							<p>At Goodluck Care, we’re always looking for compassionate, reliable and dedicated individuals who share our passion for delivering high-quality, person-centred care.</p>
+							<p>Join a friendly, supportive and professional team where your contribution is valued, your development is encouraged and your work makes a meaningful difference.</p>
+							<p>Whether you’re an experienced carer or just starting your career in care, we’d love to hear from you.</p>
+							<p>Complete the application form below, and a member of our recruitment team will be in touch.</p>
+						</div>
 						<form action="careermailer.php" id="career-form" method="post">
 							<div class="career_field">
 								<label for="career-name">Name</label>

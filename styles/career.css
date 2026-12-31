@@ -38,13 +38,26 @@
 	background: #32c69a;
 	margin-top: 14px;
 }
-.career .career_text
+.career .career_lead
+{
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 1.5;
+	color: #1b8765;
+	text-align: left;
+	margin-bottom: 14px;
+}
+.career_text
+{
+	margin-bottom: 26px;
+}
+.career .career_text p
 {
 	font-size: 15px;
 	line-height: 1.8;
 	color: #5f6368;
 	text-align: left;
-	margin-bottom: 26px;
+	margin-bottom: 14px;
 }
 .career_field
 {
