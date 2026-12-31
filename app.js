@@ -6,6 +6,15 @@ $(function() {
 	// Get the messages div.
 	var formMessages = $('#form-messages');
 
+	// The mailer may answer with plain text or with {"message": "..."}.
+	function messageText(response) {
+		try {
+			return JSON.parse(response).message || response;
+		} catch (e) {
+			return response;
+		}
+	}
+
 	// Set up an event listener for the contact form.
 	$(form).submit(function(e) {
 		// Stop the browser from submitting the form.
@@ -26,7 +35,7 @@ $(function() {
 			$(formMessages).addClass('success');
 
 			// Set the message text.
-			$(formMessages).text(response);
+			$(formMessages).text(messageText(response));
 
 			// Clear the form.
 			$('#name').val('');
@@ -40,7 +49,7 @@ $(function() {
 
 			// Set the message text.
 			if (data.responseText !== '') {
-				$(formMessages).text(data.responseText);
+				$(formMessages).text(messageText(data.responseText));
 			} else {
 				$(formMessages).text('Oops! An error occured and your message could not be sent.');
 			}

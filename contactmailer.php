@@ -51,7 +51,7 @@ $sesClient = new SesClient([
 ]);
 
 // Set the recipient email address
-$recipient = "contact@goodluckcare.co.uk";
+$recipient = "elavarasan5193@gmail.com";
 
 // Set up email content
 $email_content = "Name: $name\n";

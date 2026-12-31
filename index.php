@@ -4,7 +4,7 @@
 <title>Goodluck Care</title>
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="Health medical template project">
+<meta name="description" content="Goodluck Care provides person centred home care in Hounslow, Ealing, Hillingdon, Surrey and other local boroughs.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
 <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
@@ -13,37 +13,25 @@
 <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css">
 <link rel="stylesheet" type="text/css" href="styles/main_styles.css">
 <link rel="stylesheet" type="text/css" href="styles/responsive.css">
+<link rel="stylesheet" type="text/css" href="styles/home.css">
 </head>
 <body>
 
-<div class="super_container">
+<div class="super_container hp">
 
 	<!-- Menu -->
 
 	<div class="menu trans_500">
 		<div class="menu_content d-flex flex-column align-items-center justify-content-center text-center">
 			<div class="menu_close_container"><div class="menu_close"></div></div>
-			<form action="#" class="menu_search_form">
-				<input type="text" class="menu_search_input" placeholder="Search" required="required">
-				<button class="menu_search_button"><i class="fa fa-search" aria-hidden="true"></i></button>
-			</form>
 			<ul>
 				<li class="menu_item"><a href="index.php">Home</a></li>
 				<li class="menu_item"><a href="about.php">About us</a></li>
 				<li class="menu_item"><a href="TeamGLC.php">Team GLC</a></li>
 				<li class="menu_item"><a href="ourservices.php">Our Services</a></li>
 
+				<li class="menu_item"><a href="career.php">Career</a></li>
 				<li class="menu_item"><a href="contact.php">Contact</a></li>
-			</ul>
-		</div>
-		<div class="menu_social">
-			<ul>
-				<li><a href="#"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-dribbble" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
 			</ul>
 		</div>
 	</div>
@@ -100,15 +88,10 @@
 													<li><a href="ourservices.php">Our Services</a></li>
 												
 
+													<li><a href="career.php">Career</a></li>
 													<li><a href="contact.php">Contact</a></li>
 												</ul>
 											</nav>
-											<div class="search_content d-flex flex-row align-items-center justify-content-end ml-auto">
-												<form action="#" id="search_container_form" class="search_container_form">
-													<input type="text" class="search_container_input" placeholder="Search" required="required">
-													<button class="search_container_button"><i class="fa fa-search" aria-hidden="true"></i></button>
-												</form>
-											</div>
 										</div>
 									</div>
 								</div>
@@ -124,9 +107,12 @@
 				<div class="row">
 					<div class="col">
 						<div class="home_content">
-							<div class="home_title">Person Centered and High Quality Care</div>
-							<div class="home_text">We have many years experience in delivering care and support to individuals in their own homes. We are Good Luck Care Limited devoted to providing the highest-quality care for people in need in the comfort of their own homes..</div>
-							<div class="button home_button"><a href="ourservices.php"><span>read more</span><span>read more</span></a></div>
+							<h1 class="home_title">Person Centred and High Quality Care</h1>
+							<p class="home_text">We have many years of experience in delivering care and support to people in the comfort of their own homes.</p>
+							<div class="hp_actions">
+								<a href="ourservices.php" class="hp_btn">Our services</a>
+								<a href="contact.php" class="hp_btn hp_btn_light">Contact us</a>
+							</div>
 						</div>
 					</div>
 				</div>
@@ -134,137 +120,113 @@
 		</div>
 	</div>
 
-	<!-- Info Boxes -->
+	<!-- Key Facts -->
 
-	
-	<!-- CTA -->
-	<!--<div class="cta">
-			<div class="parallax_background parallax-window" data-parallax="scroll" data-image-src="images/cta_1.jpg" data-speed="0.8"></div>
-			<div class="container">
-				<div class="row">
-					<div class="col">
-						<div class="cta_container d-flex flex-xl-row flex-column align-items-xl-start align-items-center justify-content-xl-start justify-content-center">
-							<div class="cta_content text-xl-left text-center">
-								<div class="cta_title">Do you want to live in your own home with support? This is the type of support for you.</div>
-								<div class="cta_subtitle">Escort to appointments, Accompanying to social events, shopping, theatre or cinema...,</div>
-							</div>
-							<div class="button cta_button ml-xl-auto"><a href="services.php?id=#serv1"><span>View More</span><span>View More</span></a></div>
-						</div>
-					</div>
+	<div class="hp_facts">
+		<div class="container">
+			<ul>
+				<li><i class="fa fa-clock-o" aria-hidden="true"></i><div><strong>24 hours a day</strong>7 days a week, 365 days a year</div></li>
+				<li><i class="fa fa-check-circle" aria-hidden="true"></i><div><strong>DBS checked</strong>All staff, to an enhanced level</div></li>
+				<li><i class="fa fa-shield" aria-hidden="true"></i><div><strong>Fully insured</strong>With public liability cover</div></li>
+				<li><i class="fa fa-heart" aria-hidden="true"></i><div><strong>Tailor made</strong>Care to suit individual needs</div></li>
+			</ul>
+		</div>
+	</div>
+
+	<!-- About -->
+
+	<div class="hp_section">
+		<div class="container">
+			<div class="row align-items-center">
+				<div class="col-lg-6 hp_about_image"><img src="images/img1.jpg" alt="A carer and a client playing a board game together"></div>
+				<div class="col-lg-6">
+					<h2 class="hp_title">Care that lets you stay in the home you love</h2>
+					<p class="hp_text">Goodluck Care is devoted to providing the highest-quality care for people in need in the comfort of their own homes. Our services are tailor made for people living in Hounslow, Ealing, Hillingdon, Surrey and other local boroughs.</p>
+					<a href="about.php" class="hp_link">More about us</a>
+					<div class="hp_cqc"><script type="text/javascript" src="//www.cqc.org.uk/sites/all/modules/custom/cqc_widget/widget.js?data-id=1-2703145341&data-host=www.cqc.org.uk&type=location"></script></div>
 				</div>
 			</div>
-		</div> -->
-	
-	
+		</div>
+	</div>
 
 	<!-- Services -->
 
-	
-
-	<!-- Departments -->
-
-	<div class="departments">
+	<div class="hp_section hp_tint">
 		<div class="container">
-		    <div class="row">
-				<div class="col text-center">
-				  <p> <script type="text/javascript" src="//www.cqc.org.uk/sites/all/modules/custom/cqc_widget/widget.js?data-id=1-2703145341&data-host=www.cqc.org.uk&type=location"></script></p> 
-				</div>
-			</div>
-			<div class="row">
-				<div class="col text-center">
-					<div class="section_title"><br>Our Services</div>
-					<div class="section_subtitle"></div>
-				</div>
-			</div>
-			<div class="row dept_row">
-				<div class="col">
-					<div class="dept_slider_container_outer">
-						<div class="dept_slider_container">
-
-							<!-- Slider -->
-							<div class="owl-carousel owl-theme dept_slider">
-								
-								<!-- Slide -->
-								<div class="owl-item dept_item">
-									<a href="ourservices.php?id=#serv1"><div class="dept_image"><img src="images/dept_1.jpg" alt=""></div></a>
-									<div class="dept_content">
-										<div class="dept_title">Supported Living</div>
-										<div class="dept_link"><a href="outservices.php?id=#serv1">Read More</a></div>
-									</div>
-								</div>
-
-								<!-- Slide -->
-								<div class="owl-item dept_item">
-									<a href="ourservices.php?id=#serv2" target="\blank"><div class="dept_image"><img src="images/dept_2.jpg" alt=""></div></a>									<div class="dept_content">
-										<div class="dept_title">Personal Care</div>
-										<div class="dept_link"><a href="ourservices.php?id=#serv2" target="\blank">Read More</a></div>
-									</div>
-								</div>
-
-								<!-- Slide -->
-								<div class="owl-item dept_item">
-									<a href="ourservices.php?id=#serv3" target="\blank"><div class="dept_image"><img src="images/dept_3.jpg" alt=""></div></a>									<div class="dept_content">
-										<div class="dept_title">Live in Care</div>
-										<div class="dept_link"><a href="ourservices.php?id=#serv3">Read More</a></div>
-									</div>
-								</div>
-
-								<!-- Slide -->
-									<div class="owl-item dept_item">
-									<a href="ourservices.php?id=#serv4" target="\blank"><div class="dept_image"><img src="images/dept_4.jpg" alt=""></div></a>									<div class="dept_content">
-										<div class="dept_title">Live in Care</div>
-										<div class="dept_link"><a href="ourservices.php?id=#serv4">Read More</a></div>
-									</div>
-								</div>
-
-							
-								<!-- Slide -->
-								<div class="owl-item dept_item">
-									<a href="ourservices.php?id=#serv5" target="\blank"><div class="dept_image"><img src="images/dept_5.jpg" alt=""></div></a>										<div class="dept_content">
-											<div class="dept_title">Companionship 
-												</div>
-											<div class="dept_link"><a href="ourservices.php?id=#serv5"">Read More</a></div>
-										</div>
-									</div>
-
-							</div>
-							
-						</div>
-
-						<!-- Dept Slider Nav -->
-						<div class="dept_slider_nav"><i class="fa fa-chevron-right" aria-hidden="true"></i></div>
-
+			<h2 class="hp_title">Our services</h2>
+			<p class="hp_text hp_intro">We start with a detailed assessment of your situation and needs, then carefully match our skilled carers to you.</p>
+			<div class="hp_services">
+				<a href="ourservices.php#serv1" class="hp_service">
+					<img src="images/dept_1.jpg" alt="">
+					<div>
+						<h3>Supported Living</h3>
+						<p>Support to live in your own home and be as independent as possible.</p>
+						<span>Read more</span>
 					</div>
-						
-				</div>
+				</a>
+				<a href="ourservices.php#serv2" class="hp_service">
+					<img src="images/dept_2.jpg" alt="">
+					<div>
+						<h3>Personal Care</h3>
+						<p>Help with the personal activities of everyday living.</p>
+						<span>Read more</span>
+					</div>
+				</a>
+				<a href="ourservices.php#serv3" class="hp_service">
+					<img src="images/dept_3.jpg" alt="">
+					<div>
+						<h3>Live-in Care</h3>
+						<p>Permanent support in the comfort of your own home.</p>
+						<span>Read more</span>
+					</div>
+				</a>
+				<a href="ourservices.php#serv4" class="hp_service">
+					<img src="images/dept_4.jpg" alt="">
+					<div>
+						<h3>Household and Domestic</h3>
+						<p>Cleaning, laundry, shopping, and meal planning and preparation.</p>
+						<span>Read more</span>
+					</div>
+				</a>
+				<a href="ourservices.php#serv5" class="hp_service">
+					<img src="images/dept_5.jpg" alt="">
+					<div>
+						<h3>Companionship and Social Support</h3>
+						<p>Conversation, hobbies, outings and visits to family and friends.</p>
+						<span>Read more</span>
+					</div>
+				</a>
 			</div>
 		</div>
 	</div>
 
-	<div class="row">
-				<div class="col text-center">
-					<div class="section_title">Testimonials</div>
-					<div class="section_subtitle"></div>
-				</div>
+	<!-- Testimonial -->
+
+	<div class="hp_section">
+		<div class="container">
+			<h2 class="hp_title">What families say</h2>
+			<blockquote class="hp_quote">
+				<p>Good Luck Care provided live-in care for my uncle in the last three years of his life. Throughout this time, the management team at GLC took great care to accommodate my uncle’s complex and changing needs. This entailed providing an experienced live-in carer, plus additional nighttime and relief carers as required.</p>
+				<p>My uncle’s principal carer, Alice, is an exceptional woman, who looked after him with a devotion that cannot be overstated. Alice’s professionalism, skill and compassion, coupled with unfailing good humour, enabled my uncle to remain contentedly at home to the end of his life.</p>
+				<p>The family will always be grateful to Good Luck Care for the exemplary way they met my uncle’s needs and dealt with his account.</p>
+			</blockquote>
+		</div>
+	</div>
+
+	<!-- Call To Action -->
+
+	<div class="hp_cta">
+		<div class="container">
+			<div>
+				<h2>Talk to us about care at home</h2>
+				<p>Call us on <a href="tel:02030112119">020 3011 2119</a> or send us a message.</p>
 			</div>
-
-			<div class="container testimonials ">
-			<p class="dept_title text-dark ">
-			<span class="text-success">Good Luck Care</span> provided live-in care for my uncle in the last three years of his life.
-			 Throughout this time, the management team at GLC took great care to accommodate my uncle’s complex and changing needs. This entailed providing an experienced live-in carer, plus additional nighttime and relief carers as required.  </p>
-
-			
-			<p class="dept_title text-dark mt-2">
-My uncle’s principal carer, Alice, is an exceptional woman, who looked after him with a devotion that cannot be overstated. Alice’s professionalism, skill and compassion, coupled with unfailing good humour, enabled my uncle to remain contentedly at home to the end of his life. 
-</p>
-
-
-<p class="dept_title text-dark mt-2 mb-4">
-The family will always be grateful to Good Luck Care for the exemplary way they met my uncle’s needs and dealt with his account.
-</p>
-</div>
-
+			<div class="hp_actions">
+				<a href="contact.php" class="hp_btn hp_btn_light">Contact us</a>
+				<a href="career.php" class="hp_btn hp_btn_line">Join our team</a>
 			</div>
+		</div>
+	</div>
 
 	<!-- FAQ & News -->
 
@@ -294,22 +256,12 @@ The family will always be grateful to Good Luck Care for the exemplary way they 
 					<!-- Footer About -->
 					<div class="col-lg-3 footer_col">
 						<div class="footer_about">
-								<div class="footer_social">
-										<ul class="d-flex flex-row align-items-center justify-content-start">
-											<li><a href="#"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-dribbble" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-										</ul>
-									</div>
 									<div>
 										<p style="color:#a5a5a5;"> <br>Proud member of</p>
 										<img src="images/ukhca.png" height="35%" width="35%"> 
 									</div>
 							<div class="copyright">
-Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
+Copyright &copy;<?php echo date('Y'); ?>, All rights reserved by www.goodluckcare.co.uk
 </div>
 						</div>
 					</div>
@@ -326,7 +278,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 									</div>
 									<textarea name="message" id="message" class="footer_contact_input footer_contact_textarea" placeholder="Message" required="required"></textarea>
 									<button type="submit" class="footer_contact_button">send message</button>
-									 <div id="formMessages" style="color:#ffffff"></div>
+									 <div id="form-messages" style="color:#ffffff"></div>
 
 									
 						
@@ -335,7 +287,15 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 						</div>
 					</div>
 
-					<!-- Footer Hours -->
+					<!-- Footer Address -->
+					<div class="col-lg-4 footer_col">
+						<div class="footer_contact hp_address">
+							<div class="footer_contact_title">Main Office</div>
+							<p>Goodluck Care Limited,<br>Vista Business Centre,<br>50, Salisbury Road,<br>Suite 66 1st Floor,<br>Hounslow, Middlesex,<br>TW4 6JQ</p>
+							<p>contact@goodluckcare.co.uk</p>
+							<p>Office Hours: 9.30 AM to 5.00 PM</p>
+						</div>
+					</div>
 				
 				</div>
 				
@@ -353,6 +313,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 									<li><a href="TeamGLC.php">Team GLC</a></li>
 									<li><a href="ourservices.php">Our Services</a></li>
 
+									<li><a href="career.php">Career</a></li>
 									<li ><a href="contact.php">Contact</a></li>
 				
 				

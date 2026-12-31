@@ -22,27 +22,14 @@
 <div class="menu trans_500">
 		<div class="menu_content d-flex flex-column align-items-center justify-content-center text-center">
 			<div class="menu_close_container"><div class="menu_close"></div></div>
-			<form action="#" class="menu_search_form">
-				<input type="text" class="menu_search_input" placeholder="Search" required="required">
-				<button class="menu_search_button"><i class="fa fa-search" aria-hidden="true"></i></button>
-			</form>
 			<ul>
 				<li class="menu_item"><a href="index.php">Home</a></li>
 				<li class="menu_item"><a href="about.php">About us</a></li>
 				<li class="menu_item"><a href="TeamGLC.php">Team GLC</a></li>
 				<li class="menu_item"><a href="ourservices.php">Our Services</a></li>
 
+				<li class="menu_item"><a href="career.php">Career</a></li>
 				<li class="menu_item"><a href="contact.php">Contact</a></li>
-			</ul>
-		</div>
-		<div class="menu_social">
-			<ul>
-				<li><a href="#"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-dribbble" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
-				<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
 			</ul>
 		</div>
 	</div>
@@ -100,15 +87,10 @@
 													<li><a href="ourservices.php">Our Services</a></li>
 												
 
+													<li><a href="career.php">Career</a></li>
 													<li><a href="contact.php">Contact</a></li>
 												</ul>
 											</nav>
-											<div class="search_content d-flex flex-row align-items-center justify-content-end ml-auto">
-												<form action="#" id="search_container_form" class="search_container_form">
-													<input type="text" class="search_container_input" placeholder="Search" required="required">
-													<button class="search_container_button"><i class="fa fa-search" aria-hidden="true"></i></button>
-												</form>
-											</div>
 										</div>
 									</div>
 								</div>
@@ -200,22 +182,12 @@
 					<!-- Footer About -->
 					<div class="col-lg-3 footer_col">
 						<div class="footer_about">
-								<div class="footer_social">
-										<ul class="d-flex flex-row align-items-center justify-content-start">
-											<li><a href="#"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-dribbble" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-behance" aria-hidden="true"></i></a></li>
-											<li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
-										</ul>
-									</div>
 									<div>
 										<p style="color:#a5a5a5;"> <br>Proud member of</p>
 										<img src="images/ukhca.png" height="35%" width="35%"> 
 									</div>
 							<div class="copyright">
-Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
+Copyright &copy;<?php echo date('Y'); ?>, All rights reserved by www.goodluckcare.co.uk
 </div>
 						</div>
 					</div>
@@ -258,6 +230,7 @@ Copyright &copy;2019, All rights reserved by www.goodluckcare.co.uk
 									<li><a href="TeamGLC.php">Team GLC</a></li>
 									<li><a href="ourservices.php">Our Services</a></li>
 
+									<li><a href="career.php">Career</a></li>
 									<li ><a href="contact.php">Contact</a></li>
 				
 				

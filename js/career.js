@@ -1,12 +1,21 @@
 $(function() {
 
 	// Get the form.
-	var form = $('#ajax-contact');
+	var form = $('#career-form');
 
 	// Get the messages div.
-	var formMessages = $('#form-messages');
+	var formMessages = $('#career-messages');
 
-	// Set up an event listener for the contact form.
+	// The mailer may answer with plain text or with {"message": "..."}.
+	function messageText(response) {
+		try {
+			return JSON.parse(response).message || response;
+		} catch (e) {
+			return response;
+		}
+	}
+
+	// Set up an event listener for the career form.
 	$(form).submit(function(e) {
 		// Stop the browser from submitting the form.
 		e.preventDefault();
@@ -26,12 +35,12 @@ $(function() {
 			$(formMessages).addClass('success');
 
 			// Set the message text.
-			$(formMessages).text(response);
+			$(formMessages).text(messageText(response));
 
 			// Clear the form.
-			$('#name').val('');
-			$('#email').val('');
-			$('#message').val('');
+			$('#career-name').val('');
+			$('#career-email').val('');
+			$('#career-phone').val('');
 		})
 		.fail(function(data) {
 			// Make sure that the formMessages div has the 'error' class.
@@ -40,7 +49,7 @@ $(function() {
 
 			// Set the message text.
 			if (data.responseText !== '') {
-				$(formMessages).text(data.responseText);
+				$(formMessages).text(messageText(data.responseText));
 			} else {
 				$(formMessages).text('Oops! An error occured and your message could not be sent.');
 			}
