@@ -51,7 +51,7 @@ $sesClient = new SesClient([
 ]);
 
 // Set the recipient email address
-$recipient = "elavarasan5193@gmail.com";
+$recipient = "asquaredigitalsolutions@gmail.com";
 
 // Set up email content
 $email_content = "Name: $name\n";
@@ -59,7 +59,7 @@ $email_content .= "Email: $email\n\n";
 $email_content .= "Message:\n$message\n";
 
 // Set up email headers
-$email_headers = "From: mailer@goodluckcare.co.uk\r\n";
+$email_headers = "From: elavarasan5193@gmail.com\r\n";
 $email_headers .= "Reply-To: $email\r\n";
 
 try {
@@ -79,7 +79,7 @@ try {
                 'Data' => $subject,
             ],
         ],
-        'Source' => 'mailer@goodluckcare.co.uk',
+        'Source' => 'elavarasan5193@gmail.com',
         'ReplyToAddresses' => [$email],
     ]);
 

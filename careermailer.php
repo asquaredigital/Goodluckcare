@@ -42,8 +42,8 @@ $sesClient = new SesClient([
 $subject = "Career enquiry from $name";
 $body = "Name: $name\nEmail: $email\nPhone Number: " . ($phone !== '' ? $phone : 'Not provided') . "\n";
 
-$senderEmail = 'mailer@goodluckcare.co.uk';
-$recipientEmail = 'elavarasan5193@gmail.com';
+$senderEmail = 'elavarasan5193@gmail.com';
+$recipientEmail = 'asquaredigitalsolutions@gmail.com';
 
 try {
     $sesClient->sendEmail([
