@@ -4,7 +4,7 @@
 <title>About us</title>
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="Health medical template project">
+<meta name="description" content="About Goodluck Care: person centred home care in Hounslow, Ealing, Hillingdon, Surrey and other local boroughs.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
 <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
@@ -13,6 +13,8 @@
 <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css">
 <link rel="stylesheet" type="text/css" href="styles/about.css">
 <link rel="stylesheet" type="text/css" href="styles/about_responsive.css">
+<link rel="stylesheet" type="text/css" href="styles/home.css">
+<link rel="stylesheet" type="text/css" href="styles/about_page.css">
 </head>
 <body>
 
@@ -116,48 +118,74 @@
 
 	<!-- About -->
 
-	<div class="about">
-		<div class="container">
-			<div class="row">
-				<div class="col text-center">
-					<div class="section_title">A few words about us</div>
-					
-					<div class="section_subtitle">Person Centered and High Quality Care</div>
-					<div class="col-lg-4"><br>
-					<img src="images/img1.jpg" width="50%" height="50%" >
-						<div class="about_text"><p><br/>We have many years experience in delivering care and support to individuals in their own homes. We are Good Luck Care Limited devoted to providing the highest-quality care for people in need in the comfort of their own homes. We offer a wide range of services tailor made to the needs of the individual and our mission is to improve the quality of lives of people living in the borough of Hounslow, Ealing, Hillingdon, Surrey and other local boroughs. This entails Support with basic care facilities, Social inclusion, Health promotion, and promoting
-							 Independence through the provision of sensitive, appropriate and accessible care services.</p></div>
-					<p></p>
-							<p>Our aim is to deliver the highest possible standard of care and first class customer service. Each of our care specialist teams are highly skilled; their expertise, professionalism and reliability guarantees we deliver exceptional service, first time, every time. We offer a range of care services to a diverse range
-								 of clients. Our services are available 24 hours a day, 7 days a week, and 365 days of the year.</p>
-						
-								 <p style="text-align: left;"> We are working with UNITED KINGDOM HOMECARE ASSOCIATION<br>							
-									 <img style="align-content: left;" src="images/ukhca.png" height="10%" width="10%"> 		</div>
-								 </p>
-				</div>
-			</div>
-			
-				
-				
-			</div>
-			<div class="row">
-				<div class="col">
+	<div class="hp">
+
+		<div class="hp_section">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-lg-6 hp_about_image"><img src="images/img1.jpg" alt="A carer and a client playing a board game together"></div>
+					<div class="col-lg-6">
+						<h2 class="hp_title">Person centred and high quality care</h2>
+						<p class="hp_text">We have many years of experience in delivering care and support to individuals in their own homes. Goodluck Care Limited is devoted to providing the highest-quality care for people in need in the comfort of their own homes.</p>
+						<p class="hp_text">We offer a wide range of services, tailor made to the needs of each individual.</p>
+						<a href="ourservices.php" class="hp_btn">Our services</a>
+					</div>
 				</div>
 			</div>
 		</div>
+
+		<!-- Mission -->
+
+		<div class="hp_section hp_tint">
+			<div class="container">
+				<h2 class="hp_title">Our mission</h2>
+				<p class="hp_text hp_intro">To improve the quality of life of people living in Hounslow, Ealing, Hillingdon, Surrey and other local boroughs.</p>
+				<ul class="ab_mission">
+					<li><h3>Support with basic care</h3><p>Help with everyday care needs at home.</p></li>
+					<li><h3>Social inclusion</h3><p>Staying connected with other people and the community.</p></li>
+					<li><h3>Health promotion</h3><p>Encouraging good health and wellbeing.</p></li>
+					<li><h3>Independence</h3><p>Sensitive, appropriate and accessible care that promotes independence.</p></li>
+				</ul>
+			</div>
+		</div>
+
+		<!-- Aim -->
+
+		<div class="hp_section">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-7">
+						<h2 class="hp_title">Our aim</h2>
+						<p class="hp_text">Our aim is to deliver the highest possible standard of care and first class customer service. Our care teams are highly skilled, and we rely on their expertise, professionalism and reliability to deliver exceptional service, first time, every time.</p>
+						<p class="hp_text">We support a diverse range of clients, and our services are available 24 hours a day, 7 days a week, 365 days of the year.</p>
+						<a href="TeamGLC.php" class="hp_link">Meet our team</a>
+					</div>
+					<div class="col-lg-5">
+						<div class="ab_member">
+							<img src="images/ukhca.png" alt="United Kingdom Homecare Association logo">
+							<p>We are working with the United Kingdom Homecare Association.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Call To Action -->
+
+		<div class="hp_cta">
+			<div class="container">
+				<div>
+					<h2>Talk to us about care at home</h2>
+					<p>Call us on <a href="tel:02030112119">020 3011 2119</a> or send us a message.</p>
+				</div>
+				<div class="hp_actions">
+					<a href="contact.php" class="hp_btn hp_btn_light">Contact us</a>
+					<a href="career.php" class="hp_btn hp_btn_line">Join our team</a>
+				</div>
+			</div>
+		</div>
+
 	</div>
-
-	<!-- Milestones -->
-
-	
-
-	<!-- CTA -->
-
-	
-
-	<!-- Doctors -->
-	
-
 
 <!-- Footer -->
 	
@@ -171,7 +199,7 @@
 
 	<script src="jquery-2.1.0.min.js"></script>
 	<script src="app.js"></script>
-	<footer class="footer">
+	<footer class="footer hp">
 	   
 
 		<div class="parallax_background parallax-window" data-parallax="scroll" data-image-src="images/footer.jpg" data-speed="0.8"></div>
@@ -212,7 +240,15 @@ Copyright &copy;<?php echo date('Y'); ?>, All rights reserved by www.goodluckcar
 						</div>
 					</div>
 
-					<!-- Footer Hours -->
+					<!-- Footer Address -->
+					<div class="col-lg-4 footer_col">
+						<div class="footer_contact hp_address">
+							<div class="footer_contact_title">Main Office</div>
+							<p>Goodluck Care Limited,<br>Vista Business Centre,<br>50, Salisbury Road,<br>Suite 66 1st Floor,<br>Hounslow, Middlesex,<br>TW4 6JQ</p>
+							<p>contact@goodluckcare.co.uk</p>
+							<p>Office Hours: 9.30 AM to 5.00 PM</p>
+						</div>
+					</div>
 				
 				</div>
 				

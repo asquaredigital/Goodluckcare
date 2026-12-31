@@ -95,43 +95,10 @@
 	outline-offset: 3px;
 }
 
-/* Key facts */
-.hp_facts
-{
-	border-bottom: 1px solid #e3eae8;
-}
-.hp_facts ul
-{
-	display: grid;
-	grid-template-columns: repeat(4, 1fr);
-	gap: 24px;
-	padding: 32px 0;
-}
-.hp_facts li
-{
-	display: flex;
-	align-items: center;
-	font-size: 14px;
-	line-height: 1.5;
-	color: #5f6368;
-}
-.hp_facts i
-{
-	flex: 0 0 40px;
-	font-size: 28px;
-	color: #26a37e;
-}
-.hp_facts strong
-{
-	display: block;
-	font-size: 16px;
-	font-weight: 600;
-	color: #2f3a38;
-}
-
 /* Sections */
 .hp_section
 {
+	background: #FFFFFF;
 	padding: 90px 0;
 }
 .hp_tint
@@ -336,10 +303,6 @@
 	{
 		font-size: 42px;
 	}
-	.hp_facts ul
-	{
-		grid-template-columns: repeat(2, 1fr);
-	}
 	.hp_about_image
 	{
 		margin-bottom: 36px;
@@ -366,11 +329,6 @@
 	.hp .home_text
 	{
 		font-size: 16px;
-	}
-	.hp_facts ul
-	{
-		grid-template-columns: 1fr;
-		gap: 18px;
 	}
 	.hp_section
 	{

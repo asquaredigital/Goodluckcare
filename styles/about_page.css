@@ -1,0 +1,80 @@
+/* About page (shared section styles are in home.css) */
+.hp p,
+.hp ul
+{
+	text-align: left;
+}
+.ab_mission
+{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 32px 48px;
+}
+.ab_mission li
+{
+	padding-top: 20px;
+	border-top: 2px solid #32c69a;
+}
+.ab_mission h3
+{
+	font-size: 19px;
+	font-weight: 600;
+	line-height: 1.35;
+	color: #2f3a38;
+	margin: 0 0 6px;
+}
+.hp .ab_mission p
+{
+	font-size: 16px;
+	line-height: 1.7;
+	color: #5f6368;
+	margin: 0;
+}
+.ab_member
+{
+	display: flex;
+	align-items: center;
+	height: 100%;
+	padding: 32px;
+	border: 1px solid #dfe7e5;
+	border-radius: 8px;
+}
+.ab_member img
+{
+	flex: 0 0 110px;
+	width: 110px;
+	margin-right: 24px;
+}
+.hp .ab_member p
+{
+	font-size: 16px;
+	line-height: 1.7;
+	color: #454d4b;
+	margin: 0;
+}
+@media only screen and (max-width: 991px)
+{
+	.ab_member
+	{
+		height: auto;
+		margin-top: 36px;
+	}
+}
+@media only screen and (max-width: 575px)
+{
+	.ab_mission
+	{
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+	.ab_member
+	{
+		padding: 22px;
+	}
+	.ab_member img
+	{
+		flex-basis: 84px;
+		width: 84px;
+		margin-right: 18px;
+	}
+}

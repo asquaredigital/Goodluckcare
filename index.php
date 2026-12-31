@@ -120,19 +120,6 @@
 		</div>
 	</div>
 
-	<!-- Key Facts -->
-
-	<div class="hp_facts">
-		<div class="container">
-			<ul>
-				<li><i class="fa fa-clock-o" aria-hidden="true"></i><div><strong>24 hours a day</strong>7 days a week, 365 days a year</div></li>
-				<li><i class="fa fa-check-circle" aria-hidden="true"></i><div><strong>DBS checked</strong>All staff, to an enhanced level</div></li>
-				<li><i class="fa fa-shield" aria-hidden="true"></i><div><strong>Fully insured</strong>With public liability cover</div></li>
-				<li><i class="fa fa-heart" aria-hidden="true"></i><div><strong>Tailor made</strong>Care to suit individual needs</div></li>
-			</ul>
-		</div>
-	</div>
-
 	<!-- About -->
 
 	<div class="hp_section">
