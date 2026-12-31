@@ -4,7 +4,7 @@
 <title>Contact us</title>
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="Health medical template project">
+<meta name="description" content="Contact Goodluck Care in Hounslow: phone, e-mail, office address, map and office hours.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css">
 <link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
@@ -13,14 +13,7 @@
 <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css">
 <link rel="stylesheet" type="text/css" href="styles/about.css">
 <link rel="stylesheet" type="text/css" href="styles/about_responsive.css">
-<link href="contact/cbootstrap.min.css" rel="stylesheet" id="bootstrap-css">
-<link href="contact/mycontact.css" rel="stylesheet" >
-
-<script src="contact/cbootstrap.min.js"></script>
-<script src="contact/cjquery.min.js"></script>
-<!------ Include the above in your HEAD tag ---------->
-
-<link rel="stylesheet" href="contact/all.css" integrity="sha384-+d0P83n9kaQMCwj8F4RJB66tzIwOKmrdb46+porD/OvrJ+37WqIM7UoBtwHO6Nlg" crossorigin="anonymous">
+<link rel="stylesheet" type="text/css" href="styles/career.css">
 </head>
 <body>
 
@@ -63,7 +56,10 @@
 									</div>
 								<div class="header_top_extra d-flex flex-row align-items-center justify-content-start ml-auto">
 										<div class="header_top_nav">
-											
+											<ul class="d-flex flex-row align-items-center justify-content-start">
+												<li><a href="contact.php">Help Desk</a></li>
+												<li><a href="contact.php">Reach Us</a></li>
+											</ul>
 										</div>
 										<div class="header_top_phone">
 											<i class="fa fa-phone" aria-hidden="true"></i>
@@ -94,7 +90,7 @@
 												
 
 													<li><a href="career.php">Career</a></li>
-													<li  class="active"><a href="contact.php">Contact&nbsp;&nbsp;&nbsp;</a></li>
+													<li  class="active"><a href="contact.php">Contact</a></li>
 												</ul>
 											</nav>
 										</div>
@@ -120,38 +116,53 @@
 		</div>
 	</div>
 
-	<!-- About -->
+	<!-- Contact -->
 
-	<div class="about">
+	<div class="about career">
 		<div class="container">
-			
 			<div class="row">
-				<div class="col-sm-8">
-				  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2485.339851462113!2d-0.3999321842313865!3d51.47027587962914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487673204f919d6d%3A0xf2807de34462397a!2sGoodluck%20Care%20Ltd!5e0!3m2!1sen!2sin!4v1572991829210!5m2!1sen!2sin" width="100%" height="320" frameborder="0" style="border:0" allowfullscreen></iframe>
+
+				<!-- Contact Details -->
+				<div class="col-lg-5 career_col">
+					<div class="career_card career_contact">
+						<h2 class="career_title">Contact details</h2>
+						<ul>
+							<li>
+								<i class="fa fa-map-marker" aria-hidden="true"></i>
+								<div><strong>Main Office</strong>Goodluck Care Limited,<br>Vista Business Centre,<br>50, Salisbury Road,<br>Suite 66 1st Floor,<br>Hounslow, Middlesex,<br>TW4 6JQ</div>
+							</li>
+							<li>
+								<i class="fa fa-phone" aria-hidden="true"></i>
+								<div><strong>Phone</strong><a href="tel:02030112119">020 3011 2119</a></div>
+							</li>
+							<li>
+								<i class="fa fa-envelope" aria-hidden="true"></i>
+								<div><strong>E-mail</strong><a href="mailto:contact@goodluckcare.co.uk">contact@goodluckcare.co.uk</a></div>
+							</li>
+							<li>
+								<i class="fa fa-globe" aria-hidden="true"></i>
+								<div><strong>Website</strong>www.goodluckcare.co.uk</div>
+							</li>
+							<li>
+								<i class="fa fa-clock-o" aria-hidden="true"></i>
+								<div><strong>Office Hours</strong>9.30 AM to 5.00 PM<small>Outside office hours, if your call is urgent you will be automatically transferred to the on call care coordinator.</small></div>
+							</li>
+						</ul>
+						<a href="#ajax-contact" class="contact_button">Send us a message</a>
+					</div>
 				</div>
-				<div class="col-sm-4" id="contact2">
-					<br/>
-			
-					<img id="img1" src="images/add.png" width="20px" height="25px"> Main Office : <br> &nbsp;&nbsp;&nbsp; GOODLUCK CARE LIMITED, <br> &nbsp;&nbsp;&nbsp;&nbsp;VISTA BUSINESS CENTRE,<br/>
-					&nbsp;&nbsp;&nbsp;&nbsp;50, SALISBURY ROAD,<br/>
-					&nbsp;&nbsp;&nbsp;&nbsp;SUITE 66 1st FLOOR,<br/>
 
-					&nbsp;&nbsp;&nbsp;&nbsp;HOUNSLOW,MIDDLESEX, <br/>
-					&nbsp;&nbsp;&nbsp;&nbsp;TW4 6JQ <br/><br/>
-					<img src="images/ph.png" width="20px" height="20px"> 020 3011 2119						<br>
-					<img src="images/mail.png" width="20px" height="15px">  contact@goodluckcare.co.uk<br>
-					<img src="images/web.png" width="20px" height="20px">  www.goodluckcare.co.uk <br><br>
-					Office Hours : 9.30 AM to 5.00 PM <br>
-<p style="text-align:justify; font-size:5px;"></p>Outside office hours, if your call is urgent you will be automatically transferred to the on call care coordinator</P>
+				<!-- Map -->
+				<div class="col-lg-7 career_col">
+					<div class="career_card contact_map">
+						<h2 class="career_title">Find us</h2>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2485.339851462113!2d-0.3999321842313865!3d51.47027587962914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487673204f919d6d%3A0xf2807de34462397a!2sGoodluck%20Care%20Ltd!5e0!3m2!1sen!2sin!4v1572991829210!5m2!1sen!2sin" title="Map showing the Goodluck Care office in Hounslow" allowfullscreen></iframe>
+					</div>
+				</div>
 
-				  </div>
-			  </div>
-				
-			</div> <br>
-			
-			
+			</div>
 		</div>
-	
+	</div>
 
 	<!-- Milestones -->
 
